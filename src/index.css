@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Noto Sans KR', sans-serif;
+    color: oklch(0.12 0.005 24);
+    background-color: oklch(0.985 0.005 85);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply w-full max-w-[1280px] mx-auto px-5 md:px-6;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-3 bg-primary-500 text-white rounded-md font-medium text-sm whitespace-nowrap cursor-pointer transition-all duration-300 hover:bg-primary-600;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-8 py-3 border border-foreground-300 text-foreground-800 rounded-md font-medium text-sm whitespace-nowrap cursor-pointer transition-all duration-300 hover:bg-foreground-50;
+  }
+
+  .btn-outline-light {
+    @apply inline-flex items-center justify-center px-8 py-3 border border-white/50 text-white rounded-md font-medium text-sm whitespace-nowrap cursor-pointer transition-all duration-300 hover:bg-white/10;
+  }
+}
